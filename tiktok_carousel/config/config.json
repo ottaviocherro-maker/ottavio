@@ -1,0 +1,39 @@
+{
+  "product_name": "Sbiancante Denti LED",
+  "output_dir": "output",
+  "canvas": { "width": 1080, "height": 1920 },
+  "slide1": {
+    "hook_text": "MIGLIOR\nSBIANCANTE",
+    "grid_images": [
+      "assets/sample_images/detail_1.jpg",
+      "assets/sample_images/detail_2.jpg",
+      "assets/sample_images/detail_3.jpg",
+      "assets/sample_images/detail_4.jpg"
+    ]
+  },
+  "slide2": {
+    "proof_image": "assets/sample_images/proof.jpg"
+  },
+  "slide3": {
+    "packaging_image": "assets/sample_images/packaging.jpg",
+    "claims": ["Sbiancante", "Vegano", "20 bustine", "Senza perossido"],
+    "cta_text": "Compra qua"
+  },
+  "processing": {
+    "random_crop_percent": [1, 3],
+    "brightness_jitter_percent": 2,
+    "contrast_jitter_percent": 2,
+    "strip_exif": true,
+    "seed": 42
+  },
+  "font": {
+    "bold_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "regular_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "emoji_path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+  },
+  "image_source": {
+    "provider": "local",
+    "api_key": "",
+    "query": "teeth whitening kit"
+  }
+}
