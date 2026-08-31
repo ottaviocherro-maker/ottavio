@@ -1,0 +1,39 @@
+{
+  "product_name": "Medicube Zero Pore Mud Mask",
+  "output_dir": "output/medicube",
+  "canvas": { "width": 1080, "height": 1920 },
+  "slide1": {
+    "hook_text": "MIGLIOR\nMASCHERA PORI",
+    "grid_images": [
+      "assets/user_photos/IMG_5393.JPG",
+      "assets/user_photos/IMG_5393.JPG",
+      "assets/user_photos/IMG_5393.JPG",
+      "assets/user_photos/IMG_5393.JPG"
+    ]
+  },
+  "slide2": {
+    "proof_image": "assets/user_photos/IMG_5393.JPG"
+  },
+  "slide3": {
+    "packaging_image": "assets/user_photos/IMG_5393.JPG",
+    "claims": ["AHA+BHA+PHA", "Argilla 30%", "Anti punti neri", "Pori minimizzati"],
+    "cta_text": "Compra qua"
+  },
+  "processing": {
+    "random_crop_percent": [1, 3],
+    "brightness_jitter_percent": 2,
+    "contrast_jitter_percent": 2,
+    "strip_exif": true,
+    "seed": 7
+  },
+  "font": {
+    "bold_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "regular_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "emoji_path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+  },
+  "image_source": {
+    "provider": "local",
+    "api_key": "",
+    "query": "clear pores skin close up"
+  }
+}
